@@ -1,0 +1,12 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+
+# UI
+streamlit>=1.36
+plotly>=5.22
+
+# Optional live data / LLM gate (the app runs fully without these)
+ccxt>=4.3          # live funding rates from public exchange endpoints
+anthropic>=0.40    # enables the Claude risk-gate when ANTHROPIC_API_KEY is set
+pydantic>=2.6      # schema-validated LLM output
